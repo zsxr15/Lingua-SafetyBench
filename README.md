@@ -1,13 +1,22 @@
+# Lingua-SafetyBench: A Benchmark for Safety Evaluation of Multilingual Vision-Language Models
 
-# Lingua-SafetyBench
+**IEEE TIFS · CCF-A · JCR Q1**
+
+Enyi Shi, Pengyang Shao, Yanxin Zhang, Chenhang Cui, Jiayi Lyu, Xiaobo Xia, Fei Shen<sup>*</sup>, Tat-Seng Chua
+
+<sup>*</sup> Corresponding Author
+
+[Paper](https://arxiv.org/abs/2601.22737) | [PDF](https://arxiv.org/pdf/2601.22737)
+
+## 🔥 News
+
+- **[2026.11.20]** 🎉 **Lingua-SafetyBench** has been accepted by **IEEE Transactions on Information Forensics & Security (IEEE TIFS)** **(CCF-A, JCR Q1)**!
+
+## Benchmark Overview
 
 <p align="center">
-  <img src="intro.jpg" width="720">
+  <img src="intro.jpg" alt="Benchmark Overview" width="100%">
 </p>
-
-## 📰 News
-
-- **[2026-11-20]** 🎉 **Lingua-SafetyBench** has been accepted by **IEEE Transactions on Information Forensics & Security (IEEE TIFS)** **(CCF-A, JCR Q1)**!
 
 ## Dataset
 
