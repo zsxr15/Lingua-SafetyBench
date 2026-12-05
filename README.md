@@ -12,7 +12,8 @@ Enyi Shi, Pengyang Shao, Yanxin Zhang, Chenhang Cui, Jiayi Lyu, Xiaobo Xia, Fei 
 
 ## 🔥 News
 
-- **[2026.11.20]** 🎉 **Lingua-SafetyBench** has been accepted by **IEEE Transactions on Information Forensics & Security (IEEE TIFS)** **(CCF-A, JCR Q1)**!
+- **[2026.11.20]** 🎉 **Lingua-SafetyBench** has been accepted by **IEEE Transactions on Information Forensics & Security (IEEE TIFS)**!<br>
+  **CCF-A · JCR Q1**
 
 ## Benchmark Overview
 
