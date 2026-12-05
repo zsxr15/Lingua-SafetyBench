@@ -131,11 +131,11 @@ If you find Lingua-SafetyBench useful for your research, please cite our paper:
 
 ```bibtex
 @article{shi2026lingua,
-  title={Lingua-SafetyBench: A Benchmark for Safety Evaluation of Multilingual Vision-Language Models},
-  author={Shi, Enyi and Shao, Pengyang and Zhang, Yanxin and Cui, Chenhang and Lyu, Jiayi and Xia, Xiaobo and Shen, Fei and Chua, Tat-Seng},
-  journal={IEEE Transactions on Information Forensics and Security},
-  doi={10.1109/TIFS.2026.3757605},
-  year={2026}
+  title   = {{Lingua-SafetyBench}: A Benchmark for Safety Evaluation of Multilingual Vision-Language Models},
+  author  = {Shi, Enyi and Shao, Pengyang and Zhang, Yanxin and Cui, Chenhang and Lyu, Jiayi and Xia, Xiaobo and Shen, Fei and Chua, Tat-Seng},
+  journal = {IEEE Transactions on Information Forensics and Security},
+  year    = {2026},
+  doi     = {10.1109/TIFS.2026.3757605}
 }
 ```
 
