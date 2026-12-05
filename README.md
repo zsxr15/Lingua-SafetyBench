@@ -2,11 +2,13 @@
 
 **IEEE TIFS · CCF-A · JCR Q1**
 
-Enyi Shi, Pengyang Shao, Yanxin Zhang, Chenhang Cui, Jiayi Lyu, Xiaobo Xia, Fei Shen<sup>*</sup>, Tat-Seng Chua
+Enyi Shi, Pengyang Shao, Yanxin Zhang, Chenhang Cui, Jiayi Lyu, Xiaobo Xia, Fei Shen<sup>✉</sup>, Tat-Seng Chua
 
-<sup>*</sup> Corresponding Author
+<sup>✉</sup> Corresponding Author
 
-[Paper](https://arxiv.org/abs/2601.22737) | [PDF](https://arxiv.org/pdf/2601.22737)
+[Paper](https://ieeexplore.ieee.org/document/11814252) | [PDF](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11814252)
+
+**DOI:** [10.1109/TIFS.2026.3757605](https://doi.org/10.1109/TIFS.2026.3757605)
 
 ## 🔥 News
 
@@ -131,7 +133,8 @@ If you find Lingua-SafetyBench useful for your research, please cite our paper:
 @article{shi2026lingua,
   title={Lingua-SafetyBench: A Benchmark for Safety Evaluation of Multilingual Vision-Language Models},
   author={Shi, Enyi and Shao, Pengyang and Zhang, Yanxin and Cui, Chenhang and Lyu, Jiayi and Xia, Xiaobo and Shen, Fei and Chua, Tat-Seng},
-  journal={arXiv preprint arXiv:2601.22737},
+  journal={IEEE Transactions on Information Forensics and Security},
+  doi={10.1109/TIFS.2026.3757605},
   year={2026}
 }
 ```
